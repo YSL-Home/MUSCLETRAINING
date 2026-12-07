@@ -1,5 +1,100 @@
 [
   {
+    "slug": "muscle-up-guide-de-progression",
+    "titre": "Maîtrise le Muscle-up : Le Guide de Progression Étape par Étape",
+    "description": "Apprends à réaliser un muscle-up avec notre guide de progression étape par étape. Améliore ta force et ta technique pour réussir ce mouvement emblématique.",
+    "descriptionSeo": "Découvre le guide ultime pour maîtriser le muscle-up. Étapes, conseils, et exercices pour améliorer ta force et ta technique en musculation.",
+    "categorie": "Technique",
+    "tempsLecture": 8,
+    "datePublication": "2026-12-07",
+    "image": "/blog/muscle-up-guide-de-progression.jpg",
+    "tags": [
+      "muscle-up",
+      "musculation",
+      "technique",
+      "force",
+      "progression"
+    ],
+    "contenu": [
+      {
+        "type": "h2",
+        "content": "Introduction au Muscle-up"
+      },
+      {
+        "type": "p",
+        "content": "Le muscle-up est un mouvement de musculation qui consiste à se hisser au-dessus d’une barre en utilisant uniquement les bras. C’est un exercice qui nécessite une grande force, une bonne technique et de la pratique. Dans cet article, nous allons vous guider à travers les étapes pour maîtriser le muscle-up, que vous soyez débutant ou avancé."
+      },
+      {
+        "type": "h2",
+        "content": "Étape 1 : Développer la Force Nécessaire"
+      },
+      {
+        "type": "p",
+        "content": "Avant de commencer à travailler sur le muscle-up, il est essentiel de développer la force nécessaire. Cela implique de renforcer les muscles des bras, des épaules et du dos. Les exercices tels que les tractions, les pompes et les tirages au poulet sont excellents pour améliorer la force globale du haut du corps."
+      },
+      {
+        "type": "ul",
+        "content": [
+          "Tirages au poulet : 3 séries de 8-12 répétitions",
+          "Pompes : 3 séries de 12-15 répétitions",
+          "Traction : 3 séries de 8-12 répétitions"
+        ]
+      },
+      {
+        "type": "h2",
+        "content": "Étape 2 : Apprendre la Technique de Base"
+      },
+      {
+        "type": "p",
+        "content": "Une fois que vous avez développé une base de force, vous pouvez commencer à apprendre la technique de base du muscle-up. La clé est de maintenir le corps droit et de utiliser les jambes pour aider à la propulsion. Il est également important de garder les coudes proches du corps et de pousser vers le haut avec les bras."
+      },
+      {
+        "type": "tip",
+        "content": "Utilisez une barre plus basse pour commencer, cela vous aidera à développer la confiance et la technique sans vous décourager."
+      },
+      {
+        "type": "h2",
+        "content": "Étape 3 : Progression vers le Muscle-up Complet"
+      },
+      {
+        "type": "p",
+        "content": "Lorsque vous vous sentez à l’aise avec la technique de base, vous pouvez commencer à progresser vers le muscle-up complet. Cela implique de passer d’une barre plus basse à une barre standard et d’augmenter progressivement la difficulté en ajoutant du poids ou en réduisant l’utilisation des jambes."
+      },
+      {
+        "type": "ol",
+        "content": [
+          "Commencez avec une barre à 1,5 m du sol",
+          "Faites 3 séries de 3 répétitions avec une pause de 30 secondes entre les séries",
+          "Augmentez la hauteur de la barre de 10 cm toutes les deux semaines"
+        ]
+      },
+      {
+        "type": "warning",
+        "content": "N’oubliez pas de vous échauffer avant de commencer et de vous étirer après l’entraînement pour éviter les blessures."
+      },
+      {
+        "type": "h2",
+        "content": "Conseils pour une Progression Rapide et Sûre"
+      },
+      {
+        "type": "p",
+        "content": "Pour une progression rapide et sûre, il est important de se concentrer sur la technique et de ne pas essayer de faire trop trop vite. Il est également crucial de s’entraîner régulièrement et de varier les exercices pour éviter les plateaux et les blessures."
+      },
+      {
+        "type": "tip",
+        "content": "Enregistrez vos séances d’entraînement pour analyser votre technique et identifier les domaines à améliorer."
+      },
+      {
+        "type": "h2",
+        "content": "Conclusion"
+      },
+      {
+        "type": "p",
+        "content": "Le muscle-up est un mouvement de musculation qui nécessite de la force, de la technique et de la pratique. En suivant les étapes et les conseils présentés dans cet article, vous pourrez maîtriser le muscle-up et améliorer votre force et votre technique globale. N’oubliez pas de vous entraîner régulièrement et de rester patient, la progression prend du temps."
+      }
+    ]
+  },
+  {
     "slug": "maitriser-les-pompes-variantes-et-progression",
     "titre": "Maîtrise les Pompes : Les Meilleures Variantes et Progressions pour un Torse Puissant",
     "description": "Apprends à maîtriser les pompes avec nos conseils experts et variantes progressives pour un torse puissant et des épaules solides.",
